@@ -1,257 +1,5 @@
 [
   {
-    "date": "2026-11-06",
-    "timestamp": "2026-11-06T20:30:56.742Z",
-    "total_checked": 58,
-    "passed": 26,
-    "flagged": 8,
-    "removed": 32,
-    "removed_entries": [
-      {
-        "title": "GreenPan - Stakt Sweepstakes",
-        "link": "https://www.contestgirl.com",
-        "source": "contestgirl",
-        "reason": "Middleman: Link points to aggregator: contestgirl.com"
-      },
-      {
-        "title": "Target Is Giving Away FREE Holiday Teddy Bear Keychains on November 7th!",
-        "link": "https://on.ltk.com/+6g24snElstcQ7yUsjAY8bA",
-        "source": "hip2save",
-        "reason": "Middleman: Link points to aggregator: on.ltk.com"
-      },
-      {
-        "title": "First Responders Get FREE $10 MyLowe’s Money (+ Free Shipping Perks)",
-        "link": "https://shoplowes.me/4B6Vy8v",
-        "source": "hip2save",
-        "reason": "Middleman: Link points to aggregator: shoplowes.me"
-      },
-      {
-        "title": "It’s MrBeast Day at Lowe’s – FREE Swarms for Rewards Members (Get There Early!)",
-        "link": "https://shoplowes.me/4wkpzht",
-        "source": "hip2save",
-        "reason": "Middleman: Link points to aggregator: shoplowes.me"
-      },
-      {
-        "title": "Halloween Food Deals & Freebies at Your Favorite Restaurants!",
-        "link": "https://www.prnewswire.com/news-releases/7-eleven-inc-serves-up-sweet-savory-and-spooky-favorites-for-halloween-302909317.html",
-        "source": "hip2save",
-        "reason": "Content: Link points to press release: prnewswire.com"
-      },
-      {
-        "title": "Free PetSmart Halloween Event Today w/ Tote Bag Giveaway & Costume Contest",
-        "link": "https://www.prnewswire.com/news-releases/petsmart-celebrates-halloween-with-free-in-store-events-including-new-meet-the-spooky-pets-experience-302895172.html",
-        "source": "hip2save",
-        "reason": "Content: Link points to press release: prnewswire.com"
-      },
-      {
-        "title": "FREE Pet Photos with Santa at Petco on December 12th",
-        "link": "https://www.prnewswire.com/news-releases/paws-on-the-nice-list-petco-unveils-never-naughty-always-nice-holiday-campaign-ft-hundreds-of-gifts-at-10-or-less-free-santa-photos-and-in-store-events-302906363.html",
-        "source": "hip2save",
-        "reason": "Content: Link points to press release: prnewswire.com"
-      },
-      {
-        "title": "Walmart+ Members Score 25 FREE 4×6 Photo Prints Every Month – Here’s How!",
-        "link": "https://on.ltk.com/+Y6kNLXWRmUAbYWaFc28WVw",
-        "source": "hip2save",
-        "reason": "Middleman: Link points to aggregator: on.ltk.com"
-      },
-      {
-        "title": "Score a FREE Bob’s Red Mill Product After Easy Online Rebate (Up to $8.99 Value!)",
-        "link": "https://discover.gotoaisle.com/offers/cmtvsdr6h0001xnmxdjv8jeau",
-        "source": "hip2save",
-        "reason": "Middleman: Link points to aggregator: gotoaisle.com"
-      },
-      {
-        "title": "Score FREE Lowe’s Merch Today at 10AM (See What We Got Yesterday!)",
-        "link": "https://shoplowes.me/4zFtTLa",
-        "source": "hip2save",
-        "reason": "Middleman: Link points to aggregator: shoplowes.me"
-      },
-      {
-        "title": "National Taco Day is October 5th, 2027 | Here’s Where to Grab Free or Cheap Tacos",
-        "link": "https://www.prnewswire.com/news-releases/baja-fresh-serves-up-delicious-deal-to-celebrate-national-taco-day-302890734.html",
-        "source": "hip2save",
-        "reason": "Content: Link points to press release: prnewswire.com"
-      },
-      {
-        "title": "2 FREE MrBeast Swarms for Lowe’s Rewards Members on 10/24",
-        "link": "https://shoplowes.me/4z33UvS",
-        "source": "hip2save",
-        "reason": "Middleman: Link points to aggregator: shoplowes.me"
-      },
-      {
-        "title": "FREE Littlest Pet Shop Kits at Five Below Today (First 50 Customers!)",
-        "link": "https://www.prnewswire.com/news-releases/littlest-pet-shop-and-like-nastya-global-youtube-sensation-launch-first-ever-collab-collection-at-global-retailers-and-announce-special-event-at-five-below-in-new-york-city-302882328.html",
-        "source": "hip2save",
-        "reason": "Content: Link points to press release: prnewswire.com"
-      },
-      {
-        "title": "FREE Tide Washing Machine Cleaner After Cash Back at Target",
-        "link": "https://on.ltk.com/+_NtZz-rygks3g5i6CVLF9A",
-        "source": "hip2save",
-        "reason": "Middleman: Link points to aggregator: on.ltk.com"
-      },
-      {
-        "title": "Better Than FREE Dove Ice Cream Parlor Mist or Deodorant at Target",
-        "link": "https://on.ltk.com/+I6v1_kkrHLv8281RL41k8A",
-        "source": "hip2save",
-        "reason": "Middleman: Link points to aggregator: on.ltk.com"
-      },
-      {
-        "title": "Walmart Baby Registry Freebies = FREE Baby Box + FREE Home Cleaning!",
-        "link": "https://on.ltk.com/+OFKICwt_SP1hkGo08ECvSg",
-        "source": "hip2save",
-        "reason": "Middleman: Link points to aggregator: on.ltk.com"
-      },
-      {
-        "title": "FREE Little Spoon Smoothie Pouch After Cash Back at Target",
-        "link": "https://on.ltk.com/+lbT28DhkNIjR41f47L4_Hg",
-        "source": "hip2save",
-        "reason": "Middleman: Link points to aggregator: on.ltk.com"
-      },
-      {
-        "title": "FREE Starbucks Creamer?! Grab Yours With This Easy Rebate",
-        "link": "https://on.ltk.com/+fsHbZcXym57l4DBQX-vHFw",
-        "source": "hip2save",
-        "reason": "Middleman: Link points to aggregator: on.ltk.com"
-      },
-      {
-        "title": "FREE 5-Count Pampers Amore Diaper Trial Pack at Target (Check Your Circle Offers!)",
-        "link": "https://on.ltk.com/+KNKElW8IjMfdYFYVEvdm4w",
-        "source": "hip2save",
-        "reason": "Middleman: Link points to aggregator: on.ltk.com"
-      },
-      {
-        "title": "The Hello Kitty and Friends ALOHA Collection Giveaway",
-        "link": "https://sweetiessweeps.com/the-hello-kitty-and-friends-aloha-collection-giveaway/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "USA Today Best of Glasshouse $1,000 Holiday Sweepstakes",
-        "link": "https://sweetiessweeps.com/usa-today-best-of-glasshouse-holiday-sweepstakes/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "The Ultimate AC BBQ Game Day Sweepstakes",
-        "link": "https://sweetiessweeps.com/the-ultimate-ac-bbq-game-day-sweepstakes/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "KitchenAid x Corkcicle MindFULLness Fridge Sweepstakes",
-        "link": "https://sweetiessweeps.com/kitchenaid-corkcicle-mindfullness-fridge-sweepstakes/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "Holiday Moments with LINDOR at the Macy’s Thanksgiving Day Parade Sweepstakes",
-        "link": "https://sweetiessweeps.com/holiday-moments-with-lindor-at-the-macys-thanksgiving-day-parade-sweepstakes/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "DiGiorno National Pizza Month Week 2 Sweepstakes",
-        "link": "https://sweetiessweeps.com/digiorno-national-pizza-month-week2-sweepstakes/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "Byers’ Choice $500 Shopping Spree Giveaway",
-        "link": "https://sweetiessweeps.com/byers-choice-shopping-spree-giveaway/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "Playroom Chronicles Spooktacular Toy Giveaway",
-        "link": "https://sweetiessweeps.com/playroom-chronicles-spooktacular-toy-giveaway/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "Kraft Singles Bet You a Cheeseburger Sweepstakes ($3,000 Cash Prize)",
-        "link": "https://sweetiessweeps.com/kraft-singles-bet-you-a-cheeseburger-sweepstakes/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "Sony Alpha 7 IV Camera Giveaway",
-        "link": "https://sweetiessweeps.com/sony-alpha-7-iv-camera-giveaway/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "Scooby-Doo Scoobtober Vans Warped Tour Sweepstakes",
-        "link": "https://sweetiessweeps.com/scooby-doo-scoobtober-vans-warped-tour-sweepstakes/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "2026 Toy Insider’s Holiday Room Full of Toys Sweepstakes",
-        "link": "https://sweetiessweeps.com/toyinsiders-holiday-room-full-of-toys-sweepstakes/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "VisionPromo JBL GO 4 Black Friday Sweepstakes",
-        "link": "https://visionpromo.nz/pages/competition-terms-and-conditions",
-        "source": "ilovegiveaways",
-        "reason": "Dead link [200]: Dead pattern: \"sold out\""
-      }
-    ],
-    "flagged_entries": [
-      {
-        "title": "2027 Home for the Holidays Sweepstakes",
-        "link": "https://hankfmutah.com/contests/home-for-the-holidays/",
-        "source": "sweepsadvantage",
-        "flag": "403 — may be bot-blocked, check manually"
-      },
-      {
-        "title": "Food Network Enchanting Bakes & Magical Escapes Sweepstakes",
-        "link": "https://www.foodnetwork.com/sponsored/sweepstakes/enchanting-bakes-and-magical-escapes-sweepstakes?",
-        "source": "sweetiessweeps",
-        "flag": "403 — may be bot-blocked, check manually"
-      },
-      {
-        "title": "JenniferMaker November 2026 Cricut Giveaway",
-        "link": "https://app.viralsweep.com/sweeps/full/bbf022-241336",
-        "source": "sweepsadvantage",
-        "flag": "403 — may be bot-blocked, check manually"
-      },
-      {
-        "title": "COR Surf + Surftech Ultimate Adventure Giveaway",
-        "link": "https://app.viralsweep.com/sweeps/full/9d46a5-238550",
-        "source": "sweepsadvantage",
-        "flag": "403 — may be bot-blocked, check manually"
-      },
-      {
-        "title": "Leatherwood Bespoke Rosin Bundle Giveaway - 3 Winners",
-        "link": "https://app.viralsweep.com/sweeps/full/671501-238827",
-        "source": "sweepsadvantage",
-        "flag": "403 — may be bot-blocked, check manually"
-      },
-      {
-        "title": "Honda CRF450RX Ride Red and Win Sweepstakes",
-        "link": "https://powersports.honda.com/crf450rx-rideredandwinsweepstakes",
-        "source": "sweepsadvantage",
-        "flag": "403 — may be bot-blocked, check manually"
-      },
-      {
-        "title": "Regal $2,000 Visa Gift Card Sweepstakes 2026",
-        "link": "https://www.regmovies.com/promotions/How-to-rob-a-bank-ultimate-payout-sweepstakes-rules",
-        "source": "ilovegiveaways",
-        "flag": "403 — may be bot-blocked, check manually"
-      },
-      {
-        "title": "Missouri Delta Medical Center Class Action Settlement",
-        "link": "https://www.mdmcpixelsettlement.com/",
-        "source": "claimdepot",
-        "flag": "403 — may be bot-blocked, check manually"
-      }
-    ]
-  },
-  {
     "date": "2026-11-07",
     "timestamp": "2026-11-07T18:44:54.267Z",
     "total_checked": 51,
@@ -5454,6 +5202,132 @@
         "title": "Blackstar Fly 3 High Gain Portable Amp Giveaway",
         "link": "https://blackstaramps.com/12-days-of-xmas-ts-cs/",
         "source": "ilovegiveaways",
+        "flag": "403 — may be bot-blocked, check manually"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "timestamp": "2026-12-08T03:30:05.527Z",
+    "total_checked": 41,
+    "passed": 27,
+    "flagged": 5,
+    "removed": 14,
+    "removed_entries": [
+      {
+        "title": "Sazerac - Buffalo Trace Gameday Untamed Sweepstakes",
+        "link": "https://www.contestgirl.com",
+        "source": "contestgirl",
+        "reason": "Middleman: Link points to aggregator: contestgirl.com"
+      },
+      {
+        "title": "FREE  $10 Macy’s Gift Cards This Weekend Only! December 5th & 6th",
+        "link": "https://sweetiessweeps.com/free-macys-gift-cards-this-weekend-only/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "CREDO Mobile Season of Giving – Win $200 to $1000 in VISA Gift Cards",
+        "link": "https://sweetiessweeps.com/credo-mobile-season-of-giving/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "Santa’s 12 Days of Christmas Giveaway",
+        "link": "https://sweetiessweeps.com/santas-12-days-of-christmas-giveaway/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "ALP’s 2026 Ford Bronco Bash Sweepstakes",
+        "link": "https://sweetiessweeps.com/alps-2026-ford-bronco-bash-sweepstakes/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "Wyze Labs Black Friday Giveaway (Multiple Winners)",
+        "link": "https://sweetiessweeps.com/wyzelabs-blackfriday-giveaway/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "Macerich Shopping Center Holiday Sweepstakes ($100k Grand Prize)",
+        "link": "https://sweetiessweeps.com/macerich-shopping-center-holiday-sweepstakes/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "G FUEL Grand Theft Auto VI GTA6 Miami Heists Giveaway",
+        "link": "https://sweetiessweeps.com/grand-theft-auto-vi-sweepstakes/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "Naplab Tempurpedic Luxe Breeze Winter Giveaway",
+        "link": "https://sweetiessweeps.com/naplab-tempurpedic-luxe-breeze-winter-giveaway/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "MSI & PCMR November to Remember Giveaway (32 Winners)",
+        "link": "https://sweetiessweeps.com/msi-pcmr-november-to-remember-giveaway/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "12 Days of RTIC Giveaways (Daily Winners)",
+        "link": "https://sweetiessweeps.com/12-days-of-rtic-giveaways-daily-winners/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "Groupon Drift Into Universal Studios Hollywood Trip Sweepstakes",
+        "link": "https://www.groupon.com/sweepstakes/universal-studios-2026",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: groupon.com"
+      },
+      {
+        "title": "USA Today The Great $5000 Holiday Grocery Giveaway",
+        "link": "https://sweetiessweeps.com/usa-today-the-great-5000-holiday-grocery-giveaway/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "Self Financial Elf in Self Giveaway 2026 - 12 Winners",
+        "link": "https://promos.mardenkane.com/Self/2026ElfInSelf/index.cfm",
+        "source": "sweepsadvantage",
+        "reason": "Middleman: Link points to aggregator: promos.mardenkane.com"
+      }
+    ],
+    "flagged_entries": [
+      {
+        "title": "Hellmann’s Score Big For Playoffs Sweepstakes ($10,000 Cash Prizes)",
+        "link": "https://www.hellmanns.com/us/en/score-big-for-playoffs.html",
+        "source": "sweetiessweeps",
+        "flag": "403 — may be bot-blocked, check manually"
+      },
+      {
+        "title": "$12M American Express robocalls class action settlement",
+        "link": "https://forms.ksacms.com/efiling/fr/eform/duke_v_americanexpresscompanies_claimform/new?form-version=1",
+        "source": "topclassactions",
+        "flag": "403 — may be bot-blocked, check manually"
+      },
+      {
+        "title": "$3.3M Legacy Professionals data breach class action settlement",
+        "link": "https://forms.ksacms.com/efiling/fr/tform/johnsonvlegacy_claimform/new?form-version=1",
+        "source": "topclassactions",
+        "flag": "403 — may be bot-blocked, check manually"
+      },
+      {
+        "title": "School of Fishing $8000 Fly Fishing Trip and Gear Giveaway",
+        "link": "https://app.viralsweep.com/vrlswp/widget/e4b17e-242888",
+        "source": "sweepsadvantage",
+        "flag": "403 — may be bot-blocked, check manually"
+      },
+      {
+        "title": "Central Falls Detention Facility Class Action Settlement",
+        "link": "https://www.detentionfacilitysettlement.com/claim/login",
+        "source": "claimdepot",
         "flag": "403 — may be bot-blocked, check manually"
       }
     ]

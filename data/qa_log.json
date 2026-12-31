@@ -1,119 +1,5 @@
 [
   {
-    "date": "2026-12-01",
-    "timestamp": "2026-12-01T04:43:50.844Z",
-    "total_checked": 39,
-    "passed": 27,
-    "flagged": 5,
-    "removed": 12,
-    "removed_entries": [
-      {
-        "title": "Breckenridge Grand Vacations - Epic Breckenridge Getaway Sweepstakes",
-        "link": "https://www.contestgirl.com",
-        "source": "contestgirl",
-        "reason": "Middleman: Link points to aggregator: contestgirl.com"
-      },
-      {
-        "title": "ALP’s 2026 Ford Bronco Bash Sweepstakes",
-        "link": "https://sweetiessweeps.com/alps-2026-ford-bronco-bash-sweepstakes/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "Wyze Labs Black Friday Giveaway (Multiple Winners)",
-        "link": "https://sweetiessweeps.com/wyzelabs-blackfriday-giveaway/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "Macerich Shopping Center Holiday Sweepstakes ($100k Grand Prize)",
-        "link": "https://sweetiessweeps.com/macerich-shopping-center-holiday-sweepstakes/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "G FUEL Grand Theft Auto VI GTA6 Miami Heists Giveaway",
-        "link": "https://sweetiessweeps.com/grand-theft-auto-vi-sweepstakes/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "Naplab Tempurpedic Luxe Breeze Winter Giveaway",
-        "link": "https://sweetiessweeps.com/naplab-tempurpedic-luxe-breeze-winter-giveaway/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "MSI & PCMR November to Remember Giveaway (32 Winners)",
-        "link": "https://sweetiessweeps.com/msi-pcmr-november-to-remember-giveaway/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "12 Days of RTIC Giveaways (Daily Winners)",
-        "link": "https://sweetiessweeps.com/12-days-of-rtic-giveaways-daily-winners/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "Groupon Drift Into Universal Studios Hollywood Trip Sweepstakes",
-        "link": "https://www.groupon.com/sweepstakes/universal-studios-2026",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: groupon.com"
-      },
-      {
-        "title": "USA Today The Great $5000 Holiday Grocery Giveaway",
-        "link": "https://sweetiessweeps.com/usa-today-the-great-5000-holiday-grocery-giveaway/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "Stock Your Shelves with Schaeffer’s Sweepstakes",
-        "link": "https://sweetiessweeps.com/stock-your-shelves-with-schaeffers-sweepstakes/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      },
-      {
-        "title": "The Hello Kitty and Friends ALOHA Collection Giveaway",
-        "link": "https://sweetiessweeps.com/the-hello-kitty-and-friends-aloha-collection-giveaway/",
-        "source": "sweetiessweeps",
-        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
-      }
-    ],
-    "flagged_entries": [
-      {
-        "title": "Half Price Books “Season’s Readings” Sweepstakes (5 Winners)",
-        "link": "https://www.hpb.com/sweepstakes.html",
-        "source": "freebieshark",
-        "flag": "403 — may be bot-blocked, check manually"
-      },
-      {
-        "title": "Gunton Corp. $5.2 Million TCPA Class Action Settlement",
-        "link": "https://forms.ksacms.com/efiling/fr/tform/newell_v_guntoncorporation_claimform/new?form-version=1&fr-wizard-page=section-1",
-        "source": "claimdepot",
-        "flag": "403 — may be bot-blocked, check manually"
-      },
-      {
-        "title": "DOHIRO Waitlist Sweepstakes",
-        "link": "https://app.viralsweep.com/sweeps/full/23c600-239608",
-        "source": "sweepsadvantage",
-        "flag": "403 — may be bot-blocked, check manually"
-      },
-      {
-        "title": "HGTV Dream Home 2027 Sweepstakes",
-        "link": "https://www.hgtv.com/sweepstakes/hgtv-dream-home/sweepstakes",
-        "source": "ultracontest",
-        "flag": "403 — may be bot-blocked, check manually"
-      },
-      {
-        "title": "Crystal Creamery Holiday Recipe Time Capsule Sweepstakes",
-        "link": "https://crystalcreamery.com/holiday-recipe-time-capsule-sweepstakes-official-rules",
-        "source": "ilovegiveaways",
-        "flag": "May require purchase — check manually"
-      }
-    ]
-  },
-  {
     "date": "2026-12-02",
     "timestamp": "2026-12-02T12:28:10.242Z",
     "total_checked": 43,
@@ -3870,6 +3756,180 @@
         "title": "SchoolFinder UNB Quiz $1000 Giveaway",
         "link": "https://www.schoolfinder.com/UNB-Quiz.aspx",
         "source": "sweepsadvantage",
+        "flag": "403 — may be bot-blocked, check manually"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "timestamp": "2026-12-31T20:55:13.406Z",
+    "total_checked": 39,
+    "passed": 19,
+    "flagged": 7,
+    "removed": 20,
+    "removed_entries": [
+      {
+        "title": "Walgreens: FREE 8×10 Photo Print",
+        "link": "https://brandcycle.shop/4dafg",
+        "source": "freebieshark",
+        "reason": "Middleman: Link points to aggregator: brandcycle.shop"
+      },
+      {
+        "title": "The Budget Fashionista Fashion Survey Giveaway – Win a $50 Amazon Gift Card!",
+        "link": "https://sweetiessweeps.com/the-budget-fashionista-fashion-survey-giveaway/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "Discovery Channel’s Puppy Bowl Fan Giveaway (60 Winners)",
+        "link": "https://sweetiessweeps.com/discovery-channels-puppy-bowl-fan-giveaway/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "PowerNation x The Wheel Group Win New Wheels Sweepstakes",
+        "link": "https://sweetiessweeps.com/powernation-x-the-wheel-group-win-new-wheels-sweepstakes/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "Carnival Cruise Line’s Winter Sweepstakes",
+        "link": "https://sweetiessweeps.com/carnival-cruise-lines-winter-sweepstakes/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "P.F. Chang’s Fortune Cookie Sweepstakes (28 Gift Card Winners)",
+        "link": "https://sweetiessweeps.com/pfchangs-fortune-cookie-sweepstakes/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "ViewSonic Corporation 12 Days of Giveaways (Daily Winners)",
+        "link": "https://sweetiessweeps.com/viewsonic-corporation-12-days-of-giveaways-daily-winners/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "Royal Caribbean 12 Days of Holiday Giveaways (17 Cruises, Daily Winners)",
+        "link": "https://sweetiessweeps.com/royal-caribbean-12-days-of-holiday-giveaways-17-cruises-daily-winners/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "REP Fitness 12 Days of LIFTMAS Sweepstakes (Daily Winners)",
+        "link": "https://sweetiessweeps.com/rep-fitness-12-days-of-liftmas-sweepstakes-daily-winners/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "12 Days of Quikaid (12 Cash Winners)",
+        "link": "https://sweetiessweeps.com/12-days-of-quikaid-12-cash-winners/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "PEBBLES Holiday Naughty or Nice List $1,000 Giveaway",
+        "link": "https://sweetiessweeps.com/pebbles-holiday-naughty-or-nice-list-giveaway/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "White Claw Hard Seltzer Holiday Giveaway ($10,000 Cash Prize)",
+        "link": "https://sweetiessweeps.com/whiteclaw-hard-seltzer-holiday-giveaway/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "Pop-Tarts Bowl Snackrifice Kit Giveaway (20 Winners)",
+        "link": "https://sweetiessweeps.com/poptarts-bowl-snackrifice-kit-giveaway/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "FREE  $10 Macy’s Gift Cards This Weekend Only! December 5th & 6th",
+        "link": "https://sweetiessweeps.com/free-macys-gift-cards-this-weekend-only/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "CREDO Mobile Season of Giving – Win $200 to $1000 in VISA Gift Cards",
+        "link": "https://sweetiessweeps.com/credo-mobile-season-of-giving/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "Paxon Energy & Infrastructure Services - Employee Wages Class Action Settlement",
+        "link": "https://paxonenergysettlement.com/",
+        "source": "classaction",
+        "reason": "Dead link [200]: Dead pattern: \"page not found\""
+      },
+      {
+        "title": "Crazy Mountain Film Festival Flyaway Sweepstakes",
+        "link": "https://crazymountain.com/pages/promotions",
+        "source": "sweetiessweeps",
+        "reason": "Dead link [200]: Dead pattern: \"sold out\""
+      },
+      {
+        "title": "Santa’s 12 Days of Christmas Giveaway",
+        "link": "https://sweetiessweeps.com/santas-12-days-of-christmas-giveaway/",
+        "source": "sweetiessweeps",
+        "reason": "Middleman: Link points to aggregator: sweetiessweeps.com"
+      },
+      {
+        "title": "TestAce $250 and Pro Year Giveaway",
+        "link": "https://testace.org/giveaway",
+        "source": "ilovegiveaways",
+        "reason": "Content: Title looks like test/sample content"
+      },
+      {
+        "title": "Pacific Edge Labs Free Peptides for Life Sweepstakes",
+        "link": "https://www.pacificedgelabs.io/win/",
+        "source": "sweepsadvantage",
+        "reason": "Dead link [520]: Empty page (16 bytes)"
+      }
+    ],
+    "flagged_entries": [
+      {
+        "title": "The Philly Pops - Canceled Shows Class Action Settlement",
+        "link": "https://www.phillypopsclassaction.com/default.aspx",
+        "source": "classaction",
+        "flag": "403 — may be bot-blocked, check manually"
+      },
+      {
+        "title": "Famadillo BoxQR Pro One-Year Membership Giveaway - 3 Winners",
+        "link": "https://famadillo.com/boxqr-pro-membership-giveaway",
+        "source": "sweepsadvantage",
+        "flag": "403 — may be bot-blocked, check manually"
+      },
+      {
+        "title": "Famadillo MagnetPure Copper Bracelet Set Giveaway",
+        "link": "https://famadillo.com/magnetpure-copper-bracelet-set-giveaway",
+        "source": "sweepsadvantage",
+        "flag": "403 — may be bot-blocked, check manually"
+      },
+      {
+        "title": "Famadillo MorrowLand Zodiac Necklace Giveaway",
+        "link": "https://famadillo.com/morrowland-zodiac-necklace-giveaway",
+        "source": "sweepsadvantage",
+        "flag": "403 — may be bot-blocked, check manually"
+      },
+      {
+        "title": "Wealthsimple Monthly Millionaire January 2027 - 216114 Winners",
+        "link": "https://www.wealthsimple.com/en-ca/monthly-millionaire",
+        "source": "sweepsadvantage",
+        "flag": "403 — may be bot-blocked, check manually"
+      },
+      {
+        "title": "Avalara $89.5 Million Securities Class Action Settlement",
+        "link": "https://avalaramergersettlement.com",
+        "source": "claimdepot",
+        "flag": "403 — may be bot-blocked, check manually"
+      },
+      {
+        "title": "Pottery Barn x 6666 Sweepstakes",
+        "link": "https://www.potterybarn.com/pages/6666-sweeps/",
+        "source": "ultracontest",
         "flag": "403 — may be bot-blocked, check manually"
       }
     ]
